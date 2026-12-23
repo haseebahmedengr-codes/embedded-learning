@@ -11,8 +11,8 @@ Working through every example and programming project in **K. N. King, *C Progra
 | Chapter | Topic | Status |
 | --- | --- | --- |
 | 2 | C Fundamentals | ✅ Done |
-| 3 | Formatted Input/Output | ⏳ Next |
-| 4 | Expressions | |
+| 3 | Formatted Input/Output | ✅ Done |
+| 4 | Expressions | ⏳ Next  |
 | 5 | Selection Statements | |
 | 6 | Loops | |
 | 7 | Basic Types | |
@@ -41,6 +41,7 @@ All programs compile with no warnings under `-Wall -Wextra`.
 
 ```
 Chap2Examples/   Chapter 2 book examples and programming projects 1–8
+Chap3Examples/   Chapter 3 book examples, exercises 1–6 and programming projects 1–6
 ```
 
 ## Roadmap
